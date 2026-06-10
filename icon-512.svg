@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rotina de Anderson">
+  <rect width="512" height="512" rx="112" fill="#07111f"/>
+  <path d="M120 272l83 83 189-207" fill="none" stroke="#2f8cff" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="386" cy="370" r="34" fill="#73b7ff"/>
+</svg>
